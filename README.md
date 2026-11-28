@@ -6,6 +6,13 @@ Demo ejecutiva en Streamlit · CRISP-DM · Arquitectura Medallion
 
 EfectIA estima cuánto dinero despachar a cada agencia y en qué fecha. Combina el historial operativo con calendario colombiano y contexto de mercado local para ayudar a Tesorería a anticipar posibles excesos o faltantes. La aplicación es una demostración comercial, no una plataforma financiera productiva.
 
+## Integrantes
+
+- Luis Gerardo Restrepo
+- Sergio Luis Pantoja Lasso
+- Andres David Bolañoz
+- Eliana Cansimanse
+
 ## Iniciar localmente
 
 Requiere Python 3.10+.
