@@ -1,10 +1,15 @@
 """Executive demo for a Colombian bank treasury-dispatch forecasting product."""
 from datetime import date, timedelta
 from pathlib import Path
+import sys
 
 import pandas as pd
 import plotly.express as px
 import streamlit as st
+
+APP_ROOT = Path(__file__).resolve().parents[1]
+if str(APP_ROOT) not in sys.path:
+    sys.path.insert(0, str(APP_ROOT))
 
 from lab.treasury import (
     AGENCIES,
@@ -65,7 +70,7 @@ def fitted_forecaster(gold):
 
 @st.cache_data(show_spinner=False)
 def demo_csv():
-    path = Path(__file__).resolve().parents[1] / "data" / "efectia_demo_tesoreria.csv"
+    path = APP_ROOT / "data" / "efectia_demo_tesoreria.csv"
     return path.read_bytes()
 
 
@@ -73,7 +78,7 @@ def cop(value):
     return f"{value:,.0f} COP".replace(",", ".")
 
 
-st.sidebar.image("assets/efectia_logo.svg", use_container_width=True)
+st.sidebar.image(str(APP_ROOT / "assets" / "efectia_logo.svg"), use_container_width=True)
 st.sidebar.caption("Inteligencia para anticipar y optimizar el efectivo")
 st.sidebar.caption("TESORERÍA INTELIGENTE · COLOMBIA")
 st.sidebar.markdown("---")
