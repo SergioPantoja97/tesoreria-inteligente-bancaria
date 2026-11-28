@@ -56,12 +56,9 @@ La descripción técnica ampliada está en [`docs/arquitectura_tesoreria.md`](do
 
 ## Publicar en Streamlit Community Cloud
 
-1. Crea un repositorio GitHub con este código; no subas datos reales ni secretos.
-2. En [share.streamlit.io](https://share.streamlit.io/), inicia sesión y autoriza el repositorio.
-3. Selecciona la rama y `lab/treasury_app.py` como archivo principal.
-4. Despliega y revisa la app; el acceso público depende de la configuración de Streamlit Community Cloud.
+El código está publicado en [SergioPantoja97/tesoreria-inteligente-bancaria](https://github.com/SergioPantoja97/tesoreria-inteligente-bancaria).
 
-Este entorno no tiene una sesión de GitHub autenticada ni acceso a tu cuenta de Streamlit. Por eso, el código queda preparado para publicar, pero la creación remota del repositorio y el despliegue necesitan tu autenticación.
+Para desplegar la aplicación, inicia sesión en [Streamlit Community Cloud](https://share.streamlit.io/), selecciona ese repositorio, la rama `main` y `lab/treasury_app.py` como archivo principal. El despliegue y la configuración de acceso público se completan desde esa cuenta.
 
 ## Pruebas
 
