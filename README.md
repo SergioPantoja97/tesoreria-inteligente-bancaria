@@ -12,6 +12,7 @@ EfectIA estima cuánto dinero despachar a cada agencia y en qué fecha. Combina 
 - Sergio Luis Pantoja Lasso
 - Andres David Bolañoz
 - Eliana Cansimanse
+- Dilmer Gutierrez
 
 ## Iniciar localmente
 
