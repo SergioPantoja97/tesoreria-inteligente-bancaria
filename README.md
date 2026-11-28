@@ -58,7 +58,9 @@ La descripción técnica ampliada está en [`docs/arquitectura_tesoreria.md`](do
 
 El código está publicado en [SergioPantoja97/tesoreria-inteligente-bancaria](https://github.com/SergioPantoja97/tesoreria-inteligente-bancaria).
 
-Para desplegar la aplicación, inicia sesión en [Streamlit Community Cloud](https://share.streamlit.io/), selecciona ese repositorio, la rama `main` y `lab/treasury_app.py` como archivo principal. El despliegue y la configuración de acceso público se completan desde esa cuenta.
+**Demo pública:** [efectia-tesoreria.streamlit.app](https://efectia-tesoreria.streamlit.app/).
+
+La aplicación se despliega desde Streamlit Community Cloud con la rama `main` y `lab/treasury_app.py` como archivo principal.
 
 ## Pruebas
 
