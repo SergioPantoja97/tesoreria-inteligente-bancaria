@@ -1,5 +1,7 @@
 """Executive demo for a Colombian bank treasury-dispatch forecasting product."""
 from datetime import date, timedelta
+from pathlib import Path
+
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -61,6 +63,12 @@ def fitted_forecaster(gold):
     return train_forecaster(gold)
 
 
+@st.cache_data(show_spinner=False)
+def demo_csv():
+    path = Path(__file__).resolve().parents[1] / "data" / "efectia_demo_tesoreria.csv"
+    return path.read_bytes()
+
+
 def cop(value):
     return f"{value:,.0f} COP".replace(",", ".")
 
@@ -72,6 +80,12 @@ st.sidebar.markdown("---")
 st.sidebar.markdown("### Configura la demostración")
 uploaded = st.sidebar.file_uploader("Cargar histórico CSV", type=["csv"])
 st.sidebar.caption("Columnas mínimas: fecha, agencia, municipio, departamento y dinero_despachado_cop.")
+st.sidebar.download_button(
+    "Descargar CSV de demostración",
+    data=demo_csv(),
+    file_name="efectia_demo_tesoreria.csv",
+    mime="text/csv",
+)
 if uploaded is None:
     layers = demo_layers()
     st.sidebar.success("Modo demo · datos 100% sintéticos")
@@ -310,14 +324,6 @@ with method:
         )
         frame = layers[selected_layer.lower()]
         st.dataframe(frame.head(20), use_container_width=True, hide_index=True)
-    sample = generate_dispatch_data().head(100).to_csv(index=False).encode("utf-8")
-    st.download_button(
-        "Descargar muestra sintética CSV",
-        sample,
-        file_name="muestra_tesoreria_sintetica.csv",
-        mime="text/csv",
-    )
-
 with pitch:
     st.markdown('<div class="section-label">Narrativa comercial · 5 minutos</div>', unsafe_allow_html=True)
     st.header("EfectIA: efectivo donde hace falta, cuando hace falta")

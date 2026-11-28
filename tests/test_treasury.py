@@ -1,5 +1,6 @@
 import pandas as pd
 import pytest
+from pathlib import Path
 
 from lab.treasury import (
     event_labels,
@@ -71,3 +72,13 @@ def test_rejects_short_history_and_missing_required_fields():
         train_forecaster(layers["gold"])
     with pytest.raises(ValueError, match="Faltan columnas"):
         prepare_layers(pd.DataFrame({"fecha": ["2025-01-01"]}))
+
+
+def test_repository_demo_csv_is_ready_for_upload():
+    csv_path = Path(__file__).parents[1] / "data" / "efectia_demo_tesoreria.csv"
+    layers = prepare_layers(pd.read_csv(csv_path))
+    assert layers["quality"]["bronze_rows"] == 5480
+    assert layers["quality"]["silver_rows"] == 5480
+    assert layers["quality"]["agencies"] == 5
+    assert layers["quality"]["date_min"] == "2023-01-01"
+    assert layers["quality"]["date_max"] == "2025-12-31"

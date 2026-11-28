@@ -33,6 +33,7 @@ Luego abre [http://localhost:8501](http://localhost:8501).
 - **Medallion:** inspecciona capas Bronze (carga), Silver (calidad) y Gold (variables del modelo).
 - **Pitch de 5 minutos:** guion comercial listo para presentar, con cifras por validar identificadas entre corchetes.
 - **CSV:** carga un histórico propio y revisa filas inválidas y duplicadas. Columnas mínimas: `fecha`, `agencia`, `municipio`, `departamento`, `dinero_despachado_cop`. Son opcionales `nombre_agencia`, `operaciones` y `dia_mercado`.
+- **Archivo de demostración:** usa [`data/efectia_demo_tesoreria.csv`](data/efectia_demo_tesoreria.csv), con 5.480 filas sintéticas de cinco agencias para 2023–2025. También puedes descargarlo desde el panel lateral de la aplicación y volver a cargarlo para mostrar el flujo de preparación.
 
 Los encabezados canónicos también se admiten: `date`, `agency_id`, `agency_name`, `municipality`, `department`, `dispatched_cop`, `operations`, `market_weekday`. `market_weekday` usa lunes=`0` a domingo=`6`; si no se entrega, se asume sábado solo para la demo. Se requieren al menos 120 días de historia para entrenar y validar.
 
