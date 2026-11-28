@@ -13,8 +13,8 @@ from lab.treasury import (
 )
 
 st.set_page_config(
-    page_title="Nexo Tesorería | Pronóstico inteligente",
-    page_icon="💸",
+    page_title="EfectIA | Tesorería inteligente",
+    page_icon="🪙",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -65,8 +65,9 @@ def cop(value):
     return f"{value:,.0f} COP".replace(",", ".")
 
 
-st.sidebar.markdown("## NEXO **/ TESORERÍA**")
-st.sidebar.caption("INTELIGENCIA OPERATIVA · COLOMBIA")
+st.sidebar.image("assets/efectia_logo.svg", use_container_width=True)
+st.sidebar.caption("Inteligencia para anticipar y optimizar el efectivo")
+st.sidebar.caption("TESORERÍA INTELIGENTE · COLOMBIA")
 st.sidebar.markdown("---")
 st.sidebar.markdown("### Configura la demostración")
 uploaded = st.sidebar.file_uploader("Cargar histórico CSV", type=["csv"])
@@ -118,7 +119,7 @@ plan_adjustment = st.sidebar.slider(
 st.markdown(
     """
     <div class="hero">
-      <div class="eyebrow">Liquidez en el lugar y el momento correctos</div>
+      <div class="eyebrow">EfectIA · Inteligencia para anticipar y optimizar el efectivo</div>
       <h1>Anticipa el efectivo.<br>Despacha con criterio.</h1>
       <p>Pronósticos diarios de dinero para operaciones de tesorería por agencia, con señales de mercado local, quincena, primas y fechas especiales de Colombia.</p>
       <div style="margin-top:19px"><span class="pill">Machine learning</span><span class="pill">Calendario colombiano</span><span class="pill">CRISP-DM + Medallion</span></div>
@@ -319,7 +320,7 @@ with method:
 
 with pitch:
     st.markdown('<div class="section-label">Narrativa comercial · 5 minutos</div>', unsafe_allow_html=True)
-    st.header("Nexo Tesorería: efectivo donde hace falta, cuando hace falta")
+    st.header("EfectIA: efectivo donde hace falta, cuando hace falta")
     st.info(
         "Guion para presentar a una entidad financiera. Reemplaza los campos entre corchetes "
         "con cifras verificadas del banco antes de usarlo externamente."
@@ -343,7 +344,7 @@ with pitch:
         ),
         (
             "1:35–2:30 · La solución",
-            "Nexo Tesorería estima el dinero que se despachará por agencia y por día. Combina "
+            "EfectIA estima el dinero que se despachará por agencia y por día. Combina "
             "el historial operativo con variables de calendario y características de cada "
             "municipio. La pantalla compara el despacho recomendado con el plan actual, "
             "muestra brechas por oficina y hace visibles los días especiales que explican "
@@ -373,7 +374,7 @@ with pitch:
             "Nuestra propuesta es convertir datos históricos y conocimiento local en una "
             "decisión diaria más anticipada y medible. El siguiente paso es seleccionar "
             "[agencias piloto], validar calidad y permisos de los datos, acordar indicadores "
-            "con Tesorería y ejecutar una prueba controlada. Nexo Tesorería ayuda a mover "
+            "con Tesorería y ejecutar una prueba controlada. EfectIA ayuda a mover "
             "el efectivo necesario —no más del necesario— a la agencia correcta y en el "
             "momento oportuno. Gracias.",
         ),
@@ -385,6 +386,6 @@ with pitch:
         )
 
 st.markdown(
-    '<div class="fineprint">Nexo Tesorería es un prototipo de demostración, no un sistema de decisión financiera listo para producción. La data precargada es sintética. Las fechas locales de mercado deben validarse con cada agencia. No cargar información personal, credenciales ni datos bancarios identificables en una demo pública.</div>',
+    '<div class="fineprint">EfectIA es un prototipo de demostración, no un sistema de decisión financiera listo para producción. La data precargada es sintética. Las fechas locales de mercado deben validarse con cada agencia. No cargar información personal, credenciales ni datos bancarios identificables en una demo pública.</div>',
     unsafe_allow_html=True,
 )

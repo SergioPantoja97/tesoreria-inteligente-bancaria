@@ -1,8 +1,8 @@
-# Nexo Tesorería: alcance y arquitectura
+# EfectIA: alcance y arquitectura
 
 ## Propuesta
 
-Nexo Tesorería es un prototipo para estimar el monto de efectivo a despachar por agencia y día. La recomendación combina patrones históricos de despacho con calendario y atributos operativos de la agencia. Está pensado como apoyo para el equipo de Tesorería, no como una orden automática de movimiento de dinero.
+EfectIA —Inteligencia para anticipar y optimizar el efectivo— es un prototipo para estimar el monto de efectivo a despachar por agencia y día. La recomendación combina patrones históricos de despacho con calendario y atributos operativos de la agencia. Está pensado como apoyo para el equipo de Tesorería, no como una orden automática de movimiento de dinero.
 
 ## CRISP-DM
 

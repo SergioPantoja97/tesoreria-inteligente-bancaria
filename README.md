@@ -1,9 +1,10 @@
-# Nexo Tesorería
+# EfectIA
 
 **Pronóstico inteligente de efectivo para agencias financieras en Colombia**
+*Inteligencia para anticipar y optimizar el efectivo*
 Demo ejecutiva en Streamlit · CRISP-DM · Arquitectura Medallion
 
-Nexo Tesorería estima cuánto dinero despachar a cada agencia y en qué fecha. Combina el historial operativo con calendario colombiano y contexto de mercado local para ayudar a Tesorería a anticipar posibles excesos o faltantes. La aplicación es una demostración comercial, no una plataforma financiera productiva.
+EfectIA estima cuánto dinero despachar a cada agencia y en qué fecha. Combina el historial operativo con calendario colombiano y contexto de mercado local para ayudar a Tesorería a anticipar posibles excesos o faltantes. La aplicación es una demostración comercial, no una plataforma financiera productiva.
 
 ## Iniciar localmente
 
